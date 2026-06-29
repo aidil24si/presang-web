@@ -1,7 +1,0 @@
-[
-  { "orderId": "RX-101", "customerName": "Budi Santoso", "status": "Completed", "totalPrice": "Rp 150.000", "orderDate": "2026-04-01" },
-  { "orderId": "RX-102", "customerName": "Siti Aminah", "status": "Pending", "totalPrice": "Rp 275.000", "orderDate": "2026-04-02" },
-  { "orderId": "RX-103", "customerName": "Andi Wijaya", "status": "Cancelled", "totalPrice": "Rp 50.000", "orderDate": "2026-04-03" },
-  { "orderId": "RX-104", "customerName": "Dewi Lestari", "status": "Completed", "totalPrice": "Rp 1.200.000", "orderDate": "2026-04-04" },
-  { "orderId": "RX-105", "customerName": "Eko Prasetyo", "status": "Pending", "totalPrice": "Rp 320.000", "orderDate": "2026-04-05" }
-]

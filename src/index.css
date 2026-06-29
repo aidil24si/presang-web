@@ -1,0 +1,11 @@
+/* File inisialisasi dasar untuk Tailwind CSS v4 */
+/* File ini mengimpor Tailwind dan mendefinisikan warna kustom Bumiana */
+
+@import "tailwindcss";
+
+@theme {
+  --color-bumiana-hijau: #2F6B3D;
+  --color-bumiana-kuning: #F4C542;
+  --color-bumiana-krem: #F8EFD8;
+  --color-bumiana-gelap: #1F3A2F;
+}

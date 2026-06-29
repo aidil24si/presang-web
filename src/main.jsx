@@ -1,12 +1,17 @@
+// Entry point utama aplikasi React
+// File ini bertugas untuk merender komponen App ke dalam elemen root di HTML
+
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import './index.css'
 import App from './App.jsx'
-import { BrowserRouter } from 'react-router-dom'
 
+// Mengambil elemen root dari HTML
+const rootElement = document.getElementById('root')
 
-createRoot(document.getElementById("root"))
-  .render(
-      <BrowserRouter>
-		      <App />
-      </BrowserRouter>
-  )
+// Membuat root dan merender aplikasi
+createRoot(rootElement).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
